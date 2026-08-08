@@ -1,6 +1,5 @@
 import { useEffect,useState } from 'react'
 import './App.css'
-import AddNewTask from './Components/AddNewTask';
 
 function App() {
   const [tasks, setTasks] = useState([{}]);
