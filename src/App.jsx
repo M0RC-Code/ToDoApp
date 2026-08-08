@@ -1,22 +1,29 @@
 import { useEffect,useState } from 'react'
 import './App.css'
+import AddNewTask from './Components/AddNewTask';
 
 function App() {
-  const [task, setTask] = useState([]);
-  const [newTaskText, setNewTaskText] = useState("");
+  const [tasks, setTasks] = useState([{}]);
   const [newTask, setNewTask] = useState({});
+  const [newTaskTxt, setNewTaskTxt] = useState("")
 
   const inputValue = (e) => {
-    setNewTaskText(e.target.value);
+    setNewTaskTxt(e.target.value)
+    setNewTask({
+      id: Date.now(),
+      task: newTaskTxt
+    })
   }
   const handelAddNewTask = () => {
-    setNewTask({
-      id: 1,
-      task: newTaskText,
-      isComplete: false
-    })
-    setTask(newTask)
-    console.log(task)
+    setTasks([...tasks, newTask])
+  }
+  const deleteTask = (nameTask) => {
+    setTasks(tasks.filter((task, index) => {
+      !task.id === nameTask ? true : false
+    }))
+  }
+  const completeTask = (nameTask) => {
+
   }
   return (
     <>
@@ -27,7 +34,15 @@ function App() {
         </div>
         <div className="container-listTask">
           <ul>
-            <li>go to gym</li>
+            {tasks.map((task, index) => {
+              return(
+                <div>
+                  <li className="container-listTask-task">{task.task}</li>
+                  <button className="container-listTask-delete" onClick={() => deleteTask(task.id)}>Delete</button>
+                  <button className="container-listTask-complete" onClick={() => completeTask(task.id)}>Complete</button> 
+                </div>
+              )
+            })}
           </ul>
         </div>
       </div>
