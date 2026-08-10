@@ -1,0 +1,28 @@
+.container {
+    margin: 30px;
+}
+.container-addTask {
+
+}
+.container-addTask-task-input {
+
+}
+.container-addTask-add-btn {
+
+}
+.container-listTask {
+
+}
+.container-listTask-task {
+
+}
+.container-listTask-delete {
+
+}
+.container-listTask-complete {
+
+}
+.complete {
+    background-color: greenyellow;
+    color: #000;
+}

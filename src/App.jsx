@@ -6,11 +6,14 @@ function App() {
   const [newTask, setNewTask] = useState({});
   const [newTaskTxt, setNewTaskTxt] = useState("")
 
+  const [styleComplete, setStyleComplete] = useState("")
+
   const inputValue = (e) => {
     setNewTaskTxt(e.target.value)
     setNewTask({
       id: Date.now(),
-      task: newTaskTxt
+      task: newTaskTxt,
+      isComplete: false
     })
   }
   const handelAddNewTask = () => {
@@ -22,7 +25,8 @@ function App() {
     }))
   }
   const completeTask = (nameTask) => {
-
+    // setTasks(tasks.isComplete = !tasks.isComplete)
+    setStyleComplete(styleComplete === "" ? "complete" : "")
   }
   return (
     <>
@@ -36,7 +40,7 @@ function App() {
             {tasks.map((task, index) => {
               return(
                 <div>
-                  <li className="container-listTask-task">{task.task}</li>
+                  <li className="container-listTask-task" style={{color: styleComplete === "" ? "yellow" : ""}}>{task.task}</li>
                   <button className="container-listTask-delete" onClick={() => deleteTask(task.id)}>Delete</button>
                   <button className="container-listTask-complete" onClick={() => completeTask(task.id)}>Complete</button> 
                 </div>
