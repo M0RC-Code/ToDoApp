@@ -1,16 +1,59 @@
-# React + Vite
+React Todo List
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A simple Todo List application built with React.
 
-Currently, two official plugins are available:
+This project is part of my React learning journey and is being developed step by step as I learn new concepts and improve my skills.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🚧 Current Status
 
-## React Compiler
+The project is currently in its early development stage.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Current features
 
-## Expanding the Oxlint configuration
+- Add new tasks
+- Delete tasks
+- Basic initial styling
+- Built with React
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Planned features
+
+- LocalStorage support
+- Mark tasks as completed
+- Edit tasks
+- Improved UI/UX
+- Additional features as the project evolves
+
+🛠️ Technologies
+
+- React
+- JavaScript
+- HTML
+- CSS
+
+🚀 Getting Started
+
+Clone the repository:
+
+git clone https://github.com/M0RC-Code/ToDoApp.git
+
+Navigate to the project directory:
+
+cd ToDoApp
+
+Install dependencies:
+
+npm install
+
+Start the development server:
+
+npm run dev
+
+📌 Project Status
+
+Version: 0.4.0
+
+The project is still under development and new features will be added in future versions.
+
+📄 License
+
+This project is licensed under the MIT License.
