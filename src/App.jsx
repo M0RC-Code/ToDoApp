@@ -21,7 +21,7 @@ function App() {
   }
   const deleteTask = (nameTask) => {
     setTasks(tasks.filter((task, index) => {
-      !task.id === nameTask ? true : false
+      task.id === nameTask ? false : true
     }))
   }
   const completeTask = (nameTask) => {
@@ -49,7 +49,7 @@ function App() {
           <ul>
             {tasks.map((task, index) => {
               return(
-                <div>
+                <div className="container-listTask-list">
                   <li className={task.isComplete === true ? styleComplete : "container-listTask-task"}>{task.task}</li>
                   <button className="container-listTask-delete" onClick={() => deleteTask(task.id)}>Delete</button>
                   <button className="container-listTask-complete" onClick={() => completeTask(task.id)}>Complete</button> 

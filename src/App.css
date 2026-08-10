@@ -1,28 +1,85 @@
 .container {
-    margin: 30px;
+    display: flex;
+    flex-direction: column;
+    margin: 30px auto;
+    width: 700px;
+    height: 800px;
+    background-color: rgba(0, 0, 0, 0.8);
 }
 .container-addTask {
-
+    display: flex;
+    gap: 10px;
+    margin: 20px;
+    justify-content: center;
 }
 .container-addTask-task-input {
-
+    width: 200px;
+    height: 50px;
+    border: 2px solid black;
+    border-radius: 15px;
+    padding-left: 10px;
+    background-color: rgba(0, 0, 0, 0.1);
+    color: #fff;
+    font-size: 1rem;
+    font-weight: bold;
+}
+.container-addTask-task-input::placeholder {
+    font-weight: 300;
+    opacity: 80%;
+    color: #fff;
 }
 .container-addTask-add-btn {
-
+    width: 100px;
+    height: 50px;
+    background-color: rgba(0, 0, 0, 0.1);
+    color: #fff;
+    border-radius: 15px;
+    font-weight: bold;
 }
 .container-listTask {
-
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    flex: 1;
+    gap: 10px;
+}
+.container-listTask-list {
+    display: flex;
+    justify-content: left;
+    border: 2px solid #fff;
+    margin: 10px;
+    border-radius: 15px;
+    padding: 15px;
+    flex-direction: column;
+    background-color: rgba(0, 0, 0, 0.2);
+    gap: 10px;
 }
 .container-listTask-task {
-
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 10px auto;
 }
 .container-listTask-delete {
-
+    width: 100%;
+    height: 40px;
+    background-color: rgba(0, 0, 0, 0.1);
+    color: red;
+    font-weight: bold;
 }
 .container-listTask-complete {
-
+    width: 100%;
+    height: 40px;
+    background-color: rgba(0, 0, 0, 0.1);
+    color: green;
+    font-weight: bold;
 }
 .complete {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 10px auto;
     background-color: greenyellow;
-    color: #000;
+    color: #fff;
+    width: 100%;
+    text-align: center;
 }
