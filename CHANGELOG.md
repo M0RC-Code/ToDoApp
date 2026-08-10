@@ -14,6 +14,16 @@ Planned
 
 ---
 
+[v0.4.1] - add REAMDE, CHANGELOG, LICENSE
+
+Fixed
+
+- Add REAMDE.md 
+- Add CHANGELOG.md
+- Add LICENSE
+
+------
+
 [v0.4.0] - Delete Bug Fix
 
 Fixed
