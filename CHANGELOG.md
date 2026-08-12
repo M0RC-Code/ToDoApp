@@ -14,6 +14,16 @@ Planned
 
 ---
 
+[v0.5.0] - Add Local Storage
+
+Fixed
+
+- change style container and body
+- change font family
+- add local storage
+
+---------
+
 [v0.4.1] - add REAMDE, CHANGELOG, LICENSE
 
 Fixed

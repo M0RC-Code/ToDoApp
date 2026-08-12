@@ -14,10 +14,10 @@ Current features
 - Delete tasks
 - Basic initial styling
 - Built with React
+- local storage
 
 Planned features
 
-- LocalStorage support
 - Mark tasks as completed
 - Edit tasks
 - Improved UI/UX
@@ -50,7 +50,7 @@ npm run dev
 
 📌 Project Status
 
-Version: 0.4.0
+Version: 0.5.0
 
 The project is still under development and new features will be added in future versions.
 
