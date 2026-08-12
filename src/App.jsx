@@ -2,28 +2,23 @@ import { useState, useEffect } from 'react'
 import './App.css'
 
 function App() {
-  const [tasks, setTasks] = useState([])
+  const [tasks, setTasks] = useState(() => {
+    // render tasks
+    try {
+      const saved = localStorage.getItem('tasks')
+      return saved ? JSON.parse(saved) : []
+    } catch {
+      return []
+    }
+  })
   const [newTaskTxt, setNewTaskTxt] = useState("")
 
-  // render task
-  useEffect(() => {
-    const savedTasks = localStorage.getItem('tasks')
-    if (savedTasks) {
-      try {
-        setTasks(JSON.parse(savedTasks))
-      } catch (error) {
-        console.error('Error ...', error)
-        setTasks([])
-      }
-    }
-  }, []) 
-
-  // update task
+  // update tasks
   useEffect(() => {
     localStorage.setItem('tasks', JSON.stringify(tasks))
   }, [tasks])
 
-  // data input
+  // get data from input
   const inputValue = (e) => {
     setNewTaskTxt(e.target.value)
   }
